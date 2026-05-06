@@ -115,10 +115,10 @@ export default function SignupPage() {
 
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
               <div className="space-y-2">
-                <Label htmlFor="name">Full Name</Label>
+                <Label htmlFor="name">Name</Label>
                 <Input
                   id="name"
-                  placeholder="Alex Chen"
+                  placeholder="Full Name"
                   {...register('name', { required: 'Name is required' })}
                 />
                 {errors.name && <p className="text-sm text-destructive">{errors.name.message}</p>}
@@ -129,7 +129,7 @@ export default function SignupPage() {
                 <Input
                   id="email"
                   type="email"
-                  placeholder="you@example.com"
+                  placeholder="Email address"
                   {...register('email', { required: 'Email is required' })}
                 />
                 {errors.email && <p className="text-sm text-destructive">{errors.email.message}</p>}
@@ -140,7 +140,7 @@ export default function SignupPage() {
                 <Input
                   id="password"
                   type="password"
-                  placeholder="••••••••"
+                  placeholder="Create new password"
                   {...register('password', {
                     required: 'Password is required',
                     minLength: { value: 8, message: 'Password must be at least 8 characters' },
@@ -154,7 +154,7 @@ export default function SignupPage() {
                 <Input
                   id="confirmPassword"
                   type="password"
-                  placeholder="••••••••"
+                  placeholder="Confirm new password"
                   {...register('confirmPassword', {
                     required: 'Please confirm your password',
                     validate: (v) => v === password || 'Passwords do not match',
