@@ -17,6 +17,7 @@
     "allowSyntheticDefaultImports": true,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
+    "types": ["node"],
     "paths": {
       "@/api/*": ["./src/server/api/*"],
       "@/*": ["./src/*"]
